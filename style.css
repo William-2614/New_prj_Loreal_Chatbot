@@ -1,0 +1,210 @@
+/* —— basic reset —— */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --loreal-black: #111111;
+  --loreal-charcoal: #2f2f2f;
+  --loreal-gold: #c8a464;
+  --loreal-gold-deep: #aa8445;
+  --loreal-ivory: #f8f4ed;
+  --loreal-cream: #fdfbf7;
+  --loreal-border: #d6c6aa;
+  --loreal-muted: #6f6558;
+}
+
+/* —— body + fonts —— */
+body {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  color: var(--loreal-charcoal);
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    var(--loreal-cream) 0%,
+    var(--loreal-ivory) 100%
+  );
+}
+
+.page-wrapper {
+  width: 90%;
+  max-width: 900px;
+}
+
+/* header */
+.site-header {
+  text-align: center;
+  padding-top: 50px;
+}
+
+.brand-logo {
+  display: block;
+  width: 180px;
+  max-width: 60%;
+  height: auto;
+  margin: 0 auto 18px;
+}
+
+.site-title {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: var(--loreal-black);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* chat window */
+.chatbox {
+  margin: 40px 0;
+}
+
+.chat-window {
+  height: 360px;
+  border: 1px solid var(--loreal-border);
+  border-top: 3px solid var(--loreal-gold);
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.5;
+  overflow-y: auto;
+  background: #ffffff;
+  white-space: pre-line;
+  box-shadow: 0 10px 24px rgba(17, 17, 17, 0.08);
+}
+
+/* messages */
+.message-row {
+  display: flex;
+  margin-bottom: 14px;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-row.ai {
+  justify-content: flex-start;
+}
+
+.msg-bubble {
+  max-width: min(78%, 540px);
+  padding: 12px 16px;
+  border-radius: 18px;
+  line-height: 1.5;
+  font-size: 16px;
+  box-shadow: 0 6px 14px rgba(17, 17, 17, 0.06);
+  word-break: break-word;
+}
+
+.msg-bubble.user {
+  background: var(--loreal-black);
+  color: #ffffff;
+  border-bottom-right-radius: 6px;
+}
+
+.msg-bubble.ai {
+  background: #f3ece1;
+  color: var(--loreal-charcoal);
+  border: 1px solid rgba(214, 198, 170, 0.75);
+  border-bottom-left-radius: 6px;
+}
+
+.latest-question {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border-left: 4px solid var(--loreal-gold);
+  background: rgba(200, 164, 100, 0.08);
+  color: var(--loreal-black);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* input row */
+.chat-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid var(--loreal-border);
+  background: #ffffff;
+  color: var(--loreal-charcoal);
+  font-size: 18px;
+}
+
+.chat-form input:focus {
+  outline: 2px solid var(--loreal-gold);
+  outline-offset: 2px;
+}
+
+.chat-form button {
+  font-size: 18px;
+  background: var(--loreal-black);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    transform 0.2s;
+}
+
+.chat-form button .material-icons {
+  font-size: 24px;
+}
+
+.chat-form button:hover {
+  background: var(--loreal-gold);
+  transform: translateY(-1px);
+}
+
+.chat-form button:focus {
+  outline: 2px solid var(--loreal-gold);
+  outline-offset: 2px;
+}
+
+/* visually hidden */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* footer */
+.site-footer {
+  margin: 60px 0 40px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--loreal-muted);
+}
+
+.site-footer nav {
+  margin-top: 12px;
+}
+
+.site-footer a {
+  margin: 0 8px;
+  color: var(--loreal-black);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--loreal-gold-deep);
+}
